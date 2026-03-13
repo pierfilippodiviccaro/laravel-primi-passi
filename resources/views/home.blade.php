@@ -6,6 +6,15 @@
     <title>miao</title>
 </head>
 <body>
-    <h1>benvenuto nella mia nuova home</h1>
+<header>
+    <nav>
+        <ul>
+            <li><a href="{{ Route('chi-siamo') }}">chi siamo</a></li>
+            <li><a href="{{ Route('contatti') }}"> contatti</a></li>
+        </ul>
+    </nav>
+</header>    
+<h1>benvenuto nella mia nuova home</h1>
+    
 </body>
 </html>
